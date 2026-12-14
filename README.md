@@ -36,7 +36,6 @@ Passei por implantação, suporte especializado, desenvolvimento, tráfego pago 
 
 <a href="https://www.raffinatosoftwares.com"><img src="img/site.jpg" alt="Site Raffinato: site institucional, landing pages e tráfego pago" width="100%"></a>
 
-Também criei o **Raffinato Stock** (contagem de estoque pelo celular, integrada ao Gestor), o **[Portal de homologados](https://www.raffinatosoftwares.com/homologados/)**, com os equipamentos e integrações compatíveis com o Gestor.
 
 ## O que eu faço
 
