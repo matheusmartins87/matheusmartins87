@@ -3,7 +3,7 @@
 <p align="center">
   <a href="https://matheusmartins.ia.br/"><img src="https://img.shields.io/badge/Site-matheusmartins.ia.br-CBF24B?style=for-the-badge&logoColor=12131A&labelColor=12131A" alt="Site"></a>
   <a href="https://www.linkedin.com/in/matheusmmgm/"><img src="https://img.shields.io/badge/LinkedIn-matheusmmgm-2B3BFF?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=12131A" alt="LinkedIn"></a>
-  <a href="mailto:mmgmmatheus@gmail.com"><img src="https://img.shields.io/badge/E--mail-mmgmmatheus@gmail.com-2B3BFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=12131A" alt="E-mail"></a>
+  <a href="mailto:mmgmmatheus@gmail.com"><img src="https://img.shields.io/badge/E--mail-contato@matheusmartins.ia.br-2B3BFF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=12131A" alt="E-mail"></a>
   <img src="https://img.shields.io/badge/Palhoça-SC-12131A?style=for-the-badge&labelColor=12131A" alt="Palhoça, SC">
 </p>
 
